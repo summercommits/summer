@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", "Hind Siliguri", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Hind Siliguri", system-ui, -apple-system, sans-serif;
+
+  --color-surface: #fbf9f3;
+  --color-surface-dim: #dcdad4;
+  --color-surface-bright: #fbf9f3;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f5f3ed;
+  --color-surface-container: #f0eee8;
+  --color-surface-container-high: #eae8e2;
+  --color-surface-container-highest: #e4e2dd;
+  --color-surface-variant: #e4e2dd;
+
+  --color-on-surface: #1b1c18;
+  --color-on-surface-variant: #424843;
+  --color-charcoal-text: #292929;
+  --color-crisp-white: #ffffff;
+  --color-subtle-border: #e8e2d5;
+  --color-outline: #737972;
+  --color-outline-variant: #c2c8c0;
+
+  --color-primary: #1e3525;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #344c3a;
+  --color-on-primary-container: #a0bca5;
+  --color-deep-forest-hover: #273a2c;
+  --color-primary-fixed: #ceead1;
+  --color-on-primary-fixed: #082011;
+
+  --color-secondary: #78573d;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #fed1af;
+  --color-on-secondary-container: #79583d;
+  --color-secondary-fixed: #ffdcc2;
+  --color-on-secondary-fixed: #2d1603;
+
+  --color-tertiary: #392f17;
+  --color-tertiary-container: #51452c;
+  --color-tertiary-fixed: #f3e0be;
+  --color-on-tertiary-fixed: #231a05;
+  --color-jute-subtle: #f2ebe1;
+
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-surface);
+    color: var(--color-charcoal-text);
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overscroll-behavior-y: none;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary-container);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

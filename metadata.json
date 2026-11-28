@@ -1,0 +1,8 @@
+{
+  "name": "Deshi — Naturally Deshi. Naturally Sustainable.",
+  "description": "Handcrafted Bangladeshi jute bags, home décor, storage baskets, and sustainable lifestyle essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
